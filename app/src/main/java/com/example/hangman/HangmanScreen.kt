@@ -264,6 +264,7 @@ fun HangmanScreen(
                     text = "🎉 YOU WIN!",
                     fontWeight = FontWeight.Bold,
                     color = Color(0xFF4CAF50),
+                    modifier = Modifier.fillMaxWidth(),
                     textAlign = TextAlign.Center
                 )
             },
